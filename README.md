@@ -5,7 +5,7 @@ Built with HTML , CSS , JS
 
 The video  : (https://drive.google.com/file/d/1Em5JJso53sZVMqbiiQMKqwWs_G-VTMww/view?usp=sharing)
 
-The demo in the vid : (https://drive.google.com/file/d/1Em5JJso53sZVMqbiiQMKqwWs_G-VTMww/view?usp=sharing)
+The demo in the vid : (https://iphone13promax-beryl.vercel.app/)
 
 I didn't use any AI tool
 
